@@ -1,0 +1,14 @@
+# CCS build output
+/Debug/
+/Release/
+*.d
+*.obj
+*.o
+*.out
+*.map
+*.elf
+*.hex
+
+# CCS workspace/IDE state (project-local settings, not the project itself)
+/.launches/
+/.settings/
